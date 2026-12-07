@@ -11,6 +11,7 @@ The Grok API is OpenAI-compatible, so this starter uses the official
 
 - `grok_chat.py` — ask Grok a single question from the command line
 - `grok_stream.py` — stream the answer token by token
+- `grok_conversation.py` — multi-turn chat in the terminal (remembers context)
 - Configuration through a `.env` file (`XAI_API_KEY`)
 - No API key in code, ever
 
@@ -31,6 +32,7 @@ Get an API key from the [xAI Console](https://console.x.ai/).
 ```bash
 python grok_chat.py "Explain what an AI agent is in one sentence."
 python grok_stream.py "Write a haiku about coding at midnight."
+python grok_conversation.py   # interactive multi-turn chat
 ```
 
 If no question is given, a friendly default prompt is used.
@@ -41,6 +43,7 @@ If no question is given, a friendly default prompt is used.
 .
 ├── grok_chat.py      # one-shot chat completion
 ├── grok_stream.py    # streaming chat completion
+├── grok_conversation.py  # multi-turn terminal chat
 ├── requirements.txt
 ├── .env.example      # copy to .env and add your XAI_API_KEY
 └── README.md
@@ -48,7 +51,7 @@ If no question is given, a friendly default prompt is used.
 
 ## Roadmap
 
-- [ ] Multi-turn conversation in the terminal
+- [x] Multi-turn conversation in the terminal
 - [ ] A tiny tool-calling example
 - [ ] Notes from building with Grok (learning log)
 

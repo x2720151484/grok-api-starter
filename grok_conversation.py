@@ -16,7 +16,7 @@ import sys
 from dotenv import load_dotenv
 from openai import OpenAI
 
-MODEL = "grok-4"
+MODEL = "grok-4.7"
 SYSTEM_PROMPT = "You are Grok, a helpful AI assistant."
 
 

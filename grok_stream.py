@@ -12,7 +12,7 @@ import sys
 from dotenv import load_dotenv
 from openai import OpenAI
 
-MODEL = "grok-4"
+MODEL = "grok-4.7"
 
 
 def main() -> None:
